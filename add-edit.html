@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add Idea</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+</style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">IdeaBoard</div>
+      <a href="dashboard.html">Back</a>
+    </nav>
+
+    <div class="form-container">
+      <h2>Add New Idea</h2>
+
+      <form id="ideaForm">
+        <input type="text" id="title" placeholder="Idea Title" required />
+        <textarea
+          id="description"
+          placeholder="Description"
+          required
+        ></textarea>
+        <input type="text" id="tags" placeholder="Tags (comma separated)" />
+
+        <select id="category">
+          <option value="Technology">Technology</option>
+          <option value="Education">Education</option>
+          <option value="Business">Business</option>
+        </select>
+
+        <button type="submit" class="btn green">Submit Idea</button>
+      </form>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
